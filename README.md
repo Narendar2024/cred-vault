@@ -91,6 +91,8 @@ The checks cover:
 
 ## Vercel
 
+Live demo: https://cred-vault-one.vercel.app
+
 The live demo uses the same request handlers. Vercel runs them on Node because that is the official function runtime there. Local `npm run dev` and `npm start` still use Deno.
 
 Set these environment variables on the Vercel project:
