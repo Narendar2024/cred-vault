@@ -7,7 +7,8 @@
     "dev": "node scripts/dev.mjs",
     "dev:web": "vite --config web/vite.config.js",
     "dev:api": "node scripts/run-deno.mjs task --config deno.json api",
-    "build": "vite build --config web/vite.config.js",
+    "build": "vite build --config web/vite.config.js && npm run build:api",
+    "build:api": "node scripts/build-api.mjs",
     "start": "node scripts/run-deno.mjs task --config deno.json start",
     "test": "node scripts/run-deno.mjs task --config deno.json test && npm run test:web",
     "test:web": "vitest run --config web/vite.config.js",
@@ -22,6 +23,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "^0.28.2",
     "jsdom": "^27.0.1",
     "vite": "^6.4.6",
     "vitest": "^4.1.12"
