@@ -1,0 +1,15 @@
+node_modules
+web/dist
+web/node_modules
+.env
+.env.local
+.env.*.local
+.neon
+.vercel
+.DS_Store
+*.log
+_brief_poster.png
+_brief_walkthrough.mp4
+_brief_frames
+_extract_brief.py
+_extract_frames.py

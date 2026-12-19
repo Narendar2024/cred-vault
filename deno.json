@@ -1,0 +1,16 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "postgres": "npm:postgres@3.4.7"
+  },
+  "tasks": {
+    "api": "deno run --allow-net --allow-env --allow-read --allow-sys server/main.ts",
+    "start": "deno run --allow-net --allow-env --allow-read --allow-sys server/main.ts --serve-web",
+    "migrate": "deno run --allow-net --allow-env --allow-read --allow-sys server/migrate.ts",
+    "seed": "deno run --allow-net --allow-env --allow-read --allow-sys server/seed.ts",
+    "test": "deno test --allow-net --allow-env --allow-read --allow-sys server/"
+  },
+  "compilerOptions": {
+    "strict": true
+  }
+}
