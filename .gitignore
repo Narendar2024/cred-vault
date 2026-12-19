@@ -1,7 +1,6 @@
 node_modules
 web/dist
 web/node_modules
-api/index.mjs
 .env
 .env.local
 .env.*.local

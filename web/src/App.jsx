@@ -71,11 +71,11 @@ export default function App() {
 
   useEffect(() => {
     listStaff()
-      .then((data) => setStaffOptions(data.staff))
+      .then((data) => setStaffOptions(Array.isArray(data.staff) ? data.staff : []))
       .catch(() => setBootError("Could not load demo staff. Is the API running?"));
 
     getMe()
-      .then((data) => setSession(data))
+      .then((data) => setSession(data?.staff ? data : null))
       .catch(() => setSession(null));
   }, []);
 
@@ -282,7 +282,7 @@ export default function App() {
     }
   }
 
-  if (!session) {
+  if (!session?.staff) {
     return (
       <div className="signin">
         <p className="crumb">AccruSys demo</p>
@@ -305,7 +305,7 @@ export default function App() {
             </option>
             {staffOptions.map((staff) => (
               <option key={staff.id} value={staff.id}>
-                {staff.name} · {staff.firmName}
+                {staff.name} · {staff.email} · {staff.firmName}
                 {staff.canManageCredentials ? "" : " · no credential access"}
               </option>
             ))}
