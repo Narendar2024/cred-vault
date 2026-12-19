@@ -486,9 +486,15 @@ export default function App() {
                           <button
                             className="ghost"
                             type="button"
-                            onClick={() => reveal(credential.id)}
+                            onClick={() => {
+                              if (revealed?.id === credential.id) {
+                                hidePassword();
+                              } else {
+                                reveal(credential.id);
+                              }
+                            }}
                           >
-                            Reveal
+                            {revealed?.id === credential.id ? "Hide" : "Reveal"}
                           </button>
                           <button
                             className="ghost copy-btn"

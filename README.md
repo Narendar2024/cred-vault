@@ -63,13 +63,13 @@ There is no password login in this exercise. The API uses a server-side demo ide
 
 On the first screen, pick one of these staff members:
 
-| Staff | Firm | Access |
-| --- | --- | --- |
-| Priya Menon | Ivory Ledger LLP | Can manage Harbor Textiles and Lotus Foods |
-| Arjun Shah | Ivory Ledger LLP | Same firm, but credential access is turned off |
-| Kavya Iyer | Northline Associates | Can manage Cedar Mills only |
+| Staff | Email | Firm | Access |
+| --- | --- | --- | --- |
+| Sairam | sairam@gmail.com | Ivory Ledger LLP | Can manage Harbor Textiles and Lotus Foods |
+| Rambabu | rambabu@gmail.com | Ivory Ledger LLP | Same firm, but credential access is turned off |
+| Varun | varun@gmail.com | Northline Associates | Can manage Cedar Mills only |
 
-Priya cannot open Cedar Mills credentials. Kavya cannot open Harbor Textiles credentials.
+Sairam cannot open Cedar Mills credentials. Varun cannot open Harbor Textiles credentials. The Gmail addresses are demo contacts only.
 
 ## Tests
 
@@ -91,7 +91,7 @@ The checks cover:
 
 ## Vercel
 
-Live demo: https://cred-vault-one.vercel.app
+Live demo: https://cred-vault-liard.vercel.app
 
 The live demo uses the same request handlers. Vercel runs them on Node because that is the official function runtime there. Local `npm run dev` and `npm start` still use Deno.
 
